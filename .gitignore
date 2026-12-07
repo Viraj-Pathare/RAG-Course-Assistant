@@ -1,0 +1,7 @@
+.env
+__pycache__/
+artifacts/
+venv/
+*.pkl
+*.json
+!sample_eval_set.json

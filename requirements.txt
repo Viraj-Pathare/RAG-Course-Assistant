@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pymupdf
+pytesseract
+sentence-transformers
+chromadb
+google-genai
+python-dotenv
+streamlit
+rank_bm25
+pillow
+requests
+scikit-learn
+pytest
+httpx

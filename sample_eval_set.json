@@ -1,0 +1,10 @@
+[
+  {"question": "What optimizer was used for training?", "ground_truth_source": "attention.pdf", "ground_truth_page": 7},
+  {"question": "What is the BLEU score of Transformer (big) on English-to-German?", "ground_truth_source": "attention.pdf", "ground_truth_page": 8},
+  {"question": "How many attention heads are used in the base model?", "ground_truth_source": "attention.pdf", "ground_truth_page": 4},
+  {"question": "What is the value of d_model in the base model?", "ground_truth_source": "attention.pdf", "ground_truth_page": 3},
+  {"question": "What hardware was used for training the base models?", "ground_truth_source": "attention.pdf", "ground_truth_page": 7},
+  {"question": "What is the late submission policy for the final project?", "ground_truth_source": null, "ground_truth_page": null},
+  {"question": "Who is the current CEO of Google?", "ground_truth_source": null, "ground_truth_page": null},
+  {"question": "What is the grading breakdown for the midterm exam?", "ground_truth_source": null, "ground_truth_page": null}
+]

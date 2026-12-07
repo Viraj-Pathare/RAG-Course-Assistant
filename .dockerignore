@@ -1,0 +1,7 @@
+.env
+__pycache__/
+artifacts/
+venv/
+.git/
+*.pkl
+chunks.json
